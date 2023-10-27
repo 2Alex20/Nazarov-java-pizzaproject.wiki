@@ -7,3 +7,9 @@ https://github.com/2Alex20/Nazarov-java-pizzaproject/wiki/REST-API-details
 |  1 | Cafe1 | Odessa | Koroleva 123  | a@i.ua  | +380 98 123 45 56 | 2023-10-10 07:17:17.000000 | 2023-10-10 19:22:33.000000
 |  2 | Cafe2 | Kiyv   | Kreshatik 234 | a2@i.ua | +380 66 55 77 123 | 2023-12-12 08:00:17.000000 | 2023-12-12 17:30:00.000000
 
+
+***
+
+=INSERT INTO `cafe` VALUES (1,'Cafe2','Lvov','Misto 555','a3@i.ua','+380 98 123 45 56','2023-10-10 7:17:17', '2023-10-10 19:22:33');=
+
+
